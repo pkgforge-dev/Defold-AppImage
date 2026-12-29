@@ -20,8 +20,8 @@ quick-sharun ./AppDir/bin/* ./AppDir/bin/packages/jdk*/bin/* ./AppDir/bin/packag
 
 # we also have to do this again after deployment
 (
-	cd ./AppDir/shared/lib
-	find ../../bin/packages/ -type f -name '*.so*' -exec ln -s {} ./ \; || :
+	cd ./AppDir/lib
+	find ../bin/packages/ -type f -name '*.so*' -exec ln -sf {} ./ \; || :
 )
 
 # Turn AppDir into AppImage
